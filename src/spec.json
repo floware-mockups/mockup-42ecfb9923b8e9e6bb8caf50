@@ -1,0 +1,189 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione e aggiornamento delle presenze, degli orari e delle attività svolte durante le sessioni del laboratorio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze-laboratorio",
+      "title": "Presenze",
+      "description": "Registro delle sessioni didattiche, con entrata, uscita e attività svolte.",
+      "metrics": [
+        {
+          "label": "Sessioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "Presenze complete",
+          "value": "5"
+        },
+        {
+          "label": "Uscite da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Lumo",
+          "09:02",
+          "11:58",
+          "Esperimenti di luce"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "09:10",
+          "12:00",
+          "Esperimenti di luce"
+        ],
+        [
+          "13/05/2026",
+          "Nubi",
+          "14:00",
+          "15:45",
+          "Modelli di carta"
+        ],
+        [
+          "13/05/2026",
+          "Rugiada",
+          "14:05",
+          "15:50",
+          "Modelli di carta"
+        ],
+        [
+          "14/05/2026",
+          "Lumo",
+          "10:00",
+          "11:30",
+          "Suoni e vibrazioni"
+        ],
+        [
+          "14/05/2026",
+          "Vela",
+          "10:08",
+          "—",
+          "Suoni e vibrazioni"
+        ],
+        [
+          "15/05/2026",
+          "Nubi",
+          "09:15",
+          "11:40",
+          "Piccoli circuiti"
+        ],
+        [
+          "15/05/2026",
+          "Rugiada",
+          "09:00",
+          "—",
+          "Piccoli circuiti"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ]
+    },
+    {
+      "id": "attivita-svolte",
+      "title": "Attività svolte",
+      "description": "Elenco delle attività annotate per sessione e partecipante.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "8"
+        },
+        {
+          "label": "Attività di gruppo",
+          "value": "5"
+        },
+        {
+          "label": "Sessioni completate",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti di luce",
+          "Lumo",
+          "2 h 56 min",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Esperimenti di luce",
+          "Vela",
+          "2 h 50 min",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Modelli di carta",
+          "Nubi",
+          "1 h 45 min",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Modelli di carta",
+          "Rugiada",
+          "1 h 45 min",
+          "Completata"
+        ],
+        [
+          "14/05/2026",
+          "Suoni e vibrazioni",
+          "Lumo",
+          "1 h 30 min",
+          "Completata"
+        ],
+        [
+          "14/05/2026",
+          "Suoni e vibrazioni",
+          "Vela",
+          "—",
+          "Da completare"
+        ],
+        [
+          "15/05/2026",
+          "Piccoli circuiti",
+          "Nubi",
+          "2 h 25 min",
+          "Completata"
+        ],
+        [
+          "15/05/2026",
+          "Piccoli circuiti",
+          "Rugiada",
+          "—",
+          "Da completare"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ]
+    }
+  ]
+}
